@@ -44,6 +44,12 @@ Durante toda a produção acontecem *playstests* com usuários para validar e re
 
 ### Controle de qualidade e polimento
 
+É uma etapa voltada para a estabilização e melhoria do que foi criado durante a etapa de produção. Erros e bugs são corrigidos e são feitos extensos testes com o usuário final. Qualquer conteúdo que esteja faltando é adicionado ao jogo. É uma etapa em que toda a equipe está envolvida e que exige organização para evitar re-trabalho e perda de eficiência. É comum criar *planilhas de estabilização e revisão* com os diferentes bugs e melhoras desejadas e estipular responsabilidades para cada área do jogo, assim como a utilização de *sistemas de versionamento e builds*, para organizar as diferentes versões testadas e revisadas. Ao final dessa etapa, o jogo estará em **beta**, com o seu conteúdo completo e pronto para uma validação final antes do lançamento.
+
+### Lançamento e pós-produção
+
+O jogo está pronto, validado e será lançado. Nesse momento, bugs e problemas surgem constantemente, já que jogadores são ótimos em encontrá-los. é necessário um esforço organizado de manter o jogo, corrigindo problemas e criando novos conteúdos conforme a demanda. Com a distribuição digital de jogos, essa etapa tornou-se mais elaborada, já que facilita a distribuição de novos conteúdos e consertos. Em algumas plataformas, como mobile, é comum ter que lidar com a variedade de dispositivos e com a demanda por conteúdo atualizado.
+
 ## Referências
 
 FULLERTON, T. **Game design workshop: a playcentric approach to creating innovative games.** 2a ed. Boston: Elsevier Morgan Kaufmann, 2008. 
