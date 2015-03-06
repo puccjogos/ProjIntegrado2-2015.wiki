@@ -27,11 +27,22 @@ Nessa etapa, a idéia inicial para o jogo é estalecida e, talvez até mais impo
 
 ### Pré-produção
 
-Após a etapa inicial de ideação,  uma equipe reduzida começa a prototipar o jogo com o objetivo de testar sua viabilidade e seu potencial. É nessa etapa que diferentes métodos e técnicas de design exploratório são utilizados, assim como ferramentas variadas para criação e experimentação de arte, som e mecânicas. É uma etapa que produz marcos como *protótipos de arte*, *primeiros jogáveis*, *protótipos analógicos*, *roteiros* e *storyboards*. Também é nessa etapa que a consolidação do design facilita a criação de documentos como o *documento de design técnico* e o *documento de game design detalhado*, com o objetivo de guiar a etapa de produção.
+Após a etapa inicial de ideação,  uma equipe reduzida e multi-disciplinar começa a prototipar o jogo com o objetivo de testar sua viabilidade e seu potencial. É nessa etapa que diferentes métodos e técnicas de design exploratório são utilizados, assim como ferramentas variadas para criação e experimentação de arte, som e mecânicas. É uma etapa que produz marcos como *protótipos de arte*, *primeiros jogáveis*, *protótipos analógicos*, *roteiros* e *storyboards*. Também é nessa etapa que a consolidação do design facilita a criação de documentos como o *documento de design técnico* e o *documento de game design detalhado*, com o objetivo de guiar a etapa de produção.
 
 ### Produção
 
+É a etapa mais longa e cara. É neste momento que o projeto ganha corpo e as idéias e conceitos elaborados anteriormente são concretizados. Durante essa etapa, a equipe tende a se manter mais separada, focada em suas especialidades, seguindo da melhor maneira possível o calendário de produção estipulado anteriormente. Programadores programam e artistas produzem arte, etc. Claro, isso não significa o fim do diálogo, mas a necessidade de uma produção eficiente torna a flexibilidade menor.
 
+Os marcos mais recorrentes nessa etapa estão listados abaixo:
+
+- **Alfas.** Todas as principais funcionalidades e conteúdos estão no jogo. Ainda está instável e sujeito a algumas mudanças. 
+- **Builds.** Diversas versões jogáveis incompletas criadas durante a produção.
+- **Fatias verticais.** Versões que mostram a interação entre diferentes sistemas do jogo. O exemplo mais comum é o de fases ou níveis do jogo.
+- **Fatias horizontais.** Versões focadas em demonstrar a funcionalidade completa de um determinado sistema do jogo. Um exemplo seria criar um build com todo o sistema de inventário ou o sistema multi-jogador funcional, mesmo que sem a arte final do jogo.
+
+Durante toda a produção acontecem *playstests* com usuários para validar e refinar diferentes aspectos do jogo, mas vamos abordar essa ferramenta em mais detalhes posteriormente.
+
+### Controle de qualidade e polimento
 
 ## Referências
 
