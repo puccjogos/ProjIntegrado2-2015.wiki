@@ -60,7 +60,7 @@ Um tipo de documento bastante utilizado para a organização de calendários é 
 
 Consiste em um documento que nos permite estimar e calcular os diferentes custos envolvidos na produção de um jogo. Custos aqui devem englobar todos os investimentos necessários à produção: equipamentos, mão-de-obra, licenças, espaço de trabalho, despesas de promoção, etc. Uma boa maneira de proceder é atribuir valores aos diferentes elementos listados no calendário e nas entregas e criar uma planilha que permita sua análise e alteração de forma consistente e clara.
 
-![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/gantt.png) 
+![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/orcamento.png) 
 
 *Exemplo de planilha de orçamento.*
 
