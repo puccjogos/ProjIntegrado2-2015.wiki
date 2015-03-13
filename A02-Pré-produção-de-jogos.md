@@ -1,3 +1,5 @@
+Aula do dia **13/03/2015**.
+
 ## Equipe
 
 Uma equipe de desenvolvimento de jogos é multidisciplinar, já que jogos são uma forma de expressão marcada pela convergência de diversos meios. Cada função tem uma série de responsabilidades no processo de desenvolvimento.
@@ -40,7 +42,23 @@ Quais materiais / produtos serão desenvolvidos ao longo do projeto? Alfas, vers
 
 ## Documentos
 
+As duas principais dimensões do planejamento, além da equipe, envolvem sua organização no tempo (*calendário*) e a organização de recursos (*orçamento*). As duas são discutidas em mais detalhes abaixo.
 
+### Calendário
+
+1. Defina, para cada entrega, uma lista de tarefas e requisitos para que seja alcançada.
+2. Defina quanto tempo será necessário para que cada tarefa ou recurso seja produzido.
+3. Defina datas iniciais e finais para cada tarefa, levando em consideração sua ordenação.
+
+Um tipo de documento bastante utilizado para a organização de calendários é um [**diagrama de Gantt**](http://pt.wikipedia.org/wiki/Diagrama_de_Gantt). Esse formato ajuda a entender as diferentes dependências e durações de cada ciclo visualmente, assim como pode ser facilmente implementado numa planilha.
+
+
+
+### Orçamento
+
+
+
+## Orçamento
 
 ## Referências
 
