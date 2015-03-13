@@ -16,13 +16,19 @@ Produzir conteúdos visuais, conceitos de arte, personagens, objetos, interfaces
 
 ## Planejamento inicial
 
-
+Na pré-produção, além de protótipos e decisões de design, é essencial consolidar o planejamento do projeto. Para conseuigr isso, as três etapas abaixo podem ajudar.
 
 ### Objetivos
 
+Defina todos os objetivos que devem ser alcançados para que seu projeto ocorra como o desejado. Lembre-se de marcar tanto objetivos técnicos quanto da experiência do jogador.
+
 ### Entregas / produtos
 
+Quais materiais / produtos serão desenvolvidos ao longo do projeto? Alfas, versões jogáveis, trabalho de arte, ferramentas de criação, etc. Toda produção que for necessária para alcançar os objetivos do projeto devem ser definidas e previstas.
+
 ## Documentos
+
+
 
 ## Referências
 
