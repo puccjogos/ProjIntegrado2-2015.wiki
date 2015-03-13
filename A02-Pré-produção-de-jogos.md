@@ -4,6 +4,10 @@ Uma equipe de desenvolvimento de jogos é multidisciplinar, já que jogos são u
 
 O fato de existir uma diversidade de funções nem sempre implica em que uma pessoa só se ocupe de uma única função ou até que se ocupe da mesma função durante todo o projeto. É importante levar em consideração as funções de cada integrante em cada etapa do processo.
 
+![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/equipes.png) 
+
+*Tamanho de equipes em diferentes plataformas.*
+
 ### Responsabilidades por função
 
 Game designer | Produtor | Programador 
@@ -13,6 +17,10 @@ Brainstorm, prototipagem, playtests, GDDs, comunicar a visão do jogo, defender 
 Artista visual | Técnicos de QA | Designer de som
 ---|---|--- 
 Produzir conteúdos visuais, conceitos de arte, personagens, objetos, interfaces, animações | Criar e executar plano de testes, documentar comportamentos inesperados e indesejados, categorizar e priorizar bugs e erros, checar crreções | Criar e executar uma identidade sonora para o jogo, produzir música e efeitos sonoros, gravar foleys, mixar som, colaborar com implementação do som
+
+![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/perfil_equipe.png) 
+
+*Perfis de equipe em diferentes plataformas.*
 
 ## Planejamento inicial
 
