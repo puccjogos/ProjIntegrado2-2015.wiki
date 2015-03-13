@@ -20,6 +20,8 @@ Artista visual | Técnicos de QA | Designer de som
 ---|---|--- 
 Produzir conteúdos visuais, conceitos de arte, personagens, objetos, interfaces, animações | Criar e executar plano de testes, documentar comportamentos inesperados e indesejados, categorizar e priorizar bugs e erros, checar crreções | Criar e executar uma identidade sonora para o jogo, produzir música e efeitos sonoros, gravar foleys, mixar som, colaborar com implementação do som
 
+### Perfil de equipe
+
 ![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/perfil_equipe.png) 
 
 *Perfis de equipe em diferentes plataformas.*
