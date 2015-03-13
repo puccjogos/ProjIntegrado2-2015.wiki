@@ -24,7 +24,11 @@ Produzir conteúdos visuais, conceitos de arte, personagens, objetos, interfaces
 
 ## Planejamento inicial
 
-Na pré-produção, além de protótipos e decisões de design, é essencial consolidar o planejamento do projeto. Para conseuigr isso, as três etapas abaixo podem ajudar.
+Na pré-produção, além de protótipos e decisões de design, é essencial consolidar o planejamento do projeto. Para conseguir isso, as três etapas abaixo podem ajudar.
+
+![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/pluxo_plano.png) 
+
+*Fluxo básico de planejamento.*
 
 ### Objetivos
 
@@ -41,4 +45,3 @@ Quais materiais / produtos serão desenvolvidos ao longo do projeto? Alfas, vers
 ## Referências
 
 FULLERTON, T. **Game design workshop: a playcentric approach to creating innovative games.** 2a ed. Boston: Elsevier Morgan Kaufmann, 2008. 
-
