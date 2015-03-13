@@ -6,12 +6,17 @@ O fato de existir uma diversidade de funções nem sempre implica em que uma pes
 
 ### Responsabilidades por função
 
-Game designer | Produtor | Artista visual | Designer de som | Produtor
-----|-----|-----|----|---
-Brainstorm, prototipagem, playtests, GDDs, comunicar a visão do jogo, defender os jogadores | Comunicação entre editora e estúdio, gerenciar calendário e orçamento, distribuir recursos, motivar e organizar equipe | 
+Game designer | Produtor | Programador 
+----|-----|-----
+Brainstorm, prototipagem, playtests, GDDs, comunicar a visão do jogo, defender os jogadores | Comunicação entre editora e estúdio, gerenciar calendário e orçamento, distribuir recursos, motivar e organizar equipe | Especificações técnicas, implementar o jogo, criar ferramentas para equipe, documentar código, contribuir com controle de qualidade
 
+Artista visual | Técnicos de QA | Designer de som
+---|---|--- 
+Produzir conteúdos visuais, conceitos de arte, personagens, objetos, interfaces, animações | Criar e executar plano de testes, documentar comportamentos inesperados e indesejados, categorizar e priorizar bugs e erros, checar crreções | Criar e executar uma identidade sonora para o jogo, produzir música e efeitos sonoros, gravar foleys, mixar som, colaborar com implementação do som
 
 ## Planejamento inicial
+
+
 
 ### Objetivos
 
