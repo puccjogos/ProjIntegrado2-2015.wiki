@@ -1,3 +1,7 @@
+Aula do dia **06/03/2015**.
+
+---
+
 É importante analisar os diferentes momentos da criação de um jogo para melhor compreender suas necessidades e possibilidades. Esse conhecimento também ajuda a não repetir erros de outras equipes ou projetos, assim como aproveitar boas práticas. É comum que cada uma dessas etapas esteja associada a *milestones*, ou entregas / marcos, que devem ser conhecidas também.
 
 ![Etapas do desenvolvimento de jogos](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/etapas.png)
