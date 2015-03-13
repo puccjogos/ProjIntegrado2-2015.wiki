@@ -1,5 +1,7 @@
 Aula do dia **13/03/2015**.
 
+---
+
 ## Equipe
 
 Uma equipe de desenvolvimento de jogos é multidisciplinar, já que jogos são uma forma de expressão marcada pela convergência de diversos meios. Cada função tem uma série de responsabilidades no processo de desenvolvimento.
