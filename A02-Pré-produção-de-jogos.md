@@ -28,7 +28,7 @@ Produzir conteúdos visuais, conceitos de arte, personagens, objetos, interfaces
 
 Na pré-produção, além de protótipos e decisões de design, é essencial consolidar o planejamento do projeto. Para conseguir isso, as três etapas abaixo podem ajudar.
 
-![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/pluxo_plano.png) 
+![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/fluxo_plano.png) 
 
 *Fluxo básico de planejamento.*
 
@@ -52,13 +52,17 @@ As duas principais dimensões do planejamento, além da equipe, envolvem sua org
 
 Um tipo de documento bastante utilizado para a organização de calendários é um [**diagrama de Gantt**](http://pt.wikipedia.org/wiki/Diagrama_de_Gantt). Esse formato ajuda a entender as diferentes dependências e durações de cada ciclo visualmente, assim como pode ser facilmente implementado numa planilha.
 
+![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/gantt.png) 
 
+*Exemplo de diagrama de Gantt.*
 
 ### Orçamento
 
+Consiste em um documento que nos permite estimar e calcular os diferentes custos envolvidos na produção de um jogo. Custos aqui devem englobar todos os investimentos necessários à produção: equipamentos, mão-de-obra, licenças, espaço de trabalho, despesas de promoção, etc. Uma boa maneira de proceder é atribuir valores aos diferentes elementos listados no calendário e nas entregas e criar uma planilha que permita sua análise e alteração de forma consistente e clara.
 
+![](https://raw.githubusercontent.com/puccjogos/ProjIntegrado2-2015/master/Imgs/gantt.png) 
 
-## Orçamento
+*Exemplo de planilha de orçamento.*
 
 ## Referências
 
