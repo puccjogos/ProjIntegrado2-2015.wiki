@@ -28,3 +28,9 @@ A granularidade de nosso calendário será de **semanas**.
 ### Orçamento (em horas-trabalho)
 
 É essencial que o projeto utilize de forma apropriada os recursos disponíveis, levando em conta o tempo de trabalho dos membros do grupo. É tão ruim sobrar capacidade de trabalho em relação ao tamanho do grupo quanto faltar.
+
+## Ferramentas
+
+- [Gantter.](http://www.gantter.com/) Ferramenta para criação de diagramas de Gantt online.
+- [Trello.](https://trello.com/) Ferramenta para organização de tarefas e comunicação de grupo.
+- [Google Drive.](https://www.google.com/intl/pt-BR/drive/) Ferramenta para colaboração em documentos.
