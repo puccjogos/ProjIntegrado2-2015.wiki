@@ -1,4 +1,4 @@
-### [[A04 Metodologias agile de produção e SCRUM]] - 27/03
+### [[A04 Metodologias de produção e SCRUM]] - 27/03
 
 - [[A03 Documentos e ferramentas]] - 20/03
 - [[A02 Pré produção de jogos]] - 13/03
