@@ -1,5 +1,6 @@
-### [[A04 Metodologias de produção e SCRUM]] - 27/03
+### [[A05 Design exploratório]] - 10/04
 
+- [[A04 Metodologias de produção e SCRUM]] - 27/03
 - [[A03 Documentos e ferramentas]] - 20/03
 - [[A02 Pré produção de jogos]] - 13/03
 - [[A01 Etapas do desenvolvimento de jogos]] - 06/03
