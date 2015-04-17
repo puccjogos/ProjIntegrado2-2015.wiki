@@ -1,5 +1,6 @@
-### [[A05 Design exploratório]] - 10/04
+### [[A06 Roteirização]] - 17/04
 
+- [[A05 Design exploratório]] - 10/04
 - [[A04 Metodologias de produção e SCRUM]] - 27/03
 - [[A03 Documentos e ferramentas]] - 20/03
 - [[A02 Pré produção de jogos]] - 13/03
