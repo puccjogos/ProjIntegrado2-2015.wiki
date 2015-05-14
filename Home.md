@@ -1,4 +1,5 @@
-### [[A08 Playtesting]] - 08/05
+### [[A09 Métricas e data-driven design]] - 15/05
+- [[A08 Playtesting]] - 08/05
 - [[A07 Prototipagem rápida]] - 24/04
 - **A06 Roteirização** - 17/04
 - [[A05 Design exploratório]] - 10/04
