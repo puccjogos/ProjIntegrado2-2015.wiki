@@ -8,7 +8,7 @@ Basicamente, um post-mortem é um documento de texto que serve para refletir sob
 
 - O que deu certo?
 - O que deu errado?
-- O que fazer no próximo projeto?
+- **O que foi aprendido para os próximos projetos?**
 
 O principal uso do post-mortem é como um *reality check*, ou seja, uma checagem para lembrar dos potenciais problemas e soluções aprendidos a partir de projetos anteriores. Esse documento pode ser tornado público ou mantido privado, mas o essencial é que sirva como um resumo auto-crítico do que foi aprendido com esse projeto.
 
