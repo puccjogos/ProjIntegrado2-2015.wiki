@@ -1,5 +1,6 @@
-### [[A10 - Pitching e comunicação]] - 22/05
+### [[A11 - Post-mortem]] - 29/05
 
+- [[A10 - Pitching e comunicação]] - 22/05
 - [[A09 Métricas e data-driven design]] - 15/05
 - [[A08 Playtesting]] - 08/05
 - [[A07 Prototipagem rápida]] - 24/04
